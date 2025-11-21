@@ -1,0 +1,41 @@
+{
+   "compilerOptions": {
+      "target": "es2020",
+      "moduleResolution": "bundler",
+      "module": "esnext",
+      "declaration": false,
+      "noLib": false,
+      "emitDecoratorMetadata": true,
+      "experimentalDecorators": true,
+      "sourceMap": false,
+      "pretty": true,
+      "forceConsistentCasingInFileNames": true,
+      "strict": false,
+      "esModuleInterop": false,
+      "allowUnreachableCode": true,
+      "allowUnusedLabels": true,
+      "noImplicitAny": true,
+      "noImplicitReturns": false,
+      "noImplicitUseStrict": false,
+      "outDir": "dist/separated",
+      "rootDir": "scripts",
+      "importsNotUsedAsValues": "remove",
+      "isolatedModules": false,
+      "verbatimModuleSyntax": true,
+      "baseUrl": "behavior_packs/",
+      "listFiles": false,
+      "noEmitHelpers": true,
+      "skipLibCheck": true,
+      "noEmitOnError": false
+   },
+   "include": [
+      "scripts/**/*",
+      "scripts_modules/language"
+   ],
+   "exclude": [
+      "lib",
+      "dist",
+      "node_modules"
+   ],
+   "compileOnSave": false
+}
